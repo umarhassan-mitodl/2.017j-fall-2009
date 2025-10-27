@@ -1,0 +1,23 @@
+---
+content_type: resource
+description: Lab assignment intended to familiarize students with the lab space, the
+  equipment in the lab, and the Arduino microcontroller.
+file: /courses/2-017j-design-of-electromechanical-robotic-systems-fall-2009/ab1b6da0d64cb2b7ec84315c7be33c0e_MIT2_017JF09_slides1.pdf
+file_size: 520099
+file_type: application/pdf
+learning_resource_types:
+- Laboratory Assignments
+license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+ocw_type: OCWFile
+parent_title: Labs
+parent_type: CourseSection
+parent_uid: eec7391f-a43a-696f-8f85-b7b86b7f34db
+resourcetype: Document
+title: Lab 1
+uid: ab1b6da0-d64c-b2b7-ec84-315c7be33c0e
+video_files:
+  video_thumbnail_file: null
+video_metadata:
+  youtube_id: null
+---
+Lab assignment intended to familiarize students with the lab space, the equipment in the lab, and the Arduino microcontroller.
